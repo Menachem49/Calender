@@ -1,0 +1,88 @@
+body {
+    font-family: 'Comic Sans MS', 'Arial', sans-serif; 
+    background-color: #f0f8ff; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+#calendar {
+    border-collapse: collapse;
+    width: 400px;
+    background-color: #fffaf0;
+    border: 2px solid #ffb6c1; 
+    border-radius: 15px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    overflow: hidden;
+}
+
+#month-year {
+    text-align: center;
+    font-size: 24px;
+    color: #ff69b4; 
+    margin: 10px 0;
+    text-shadow: 1px 1px 2px #ffc0cb; 
+}
+
+button {
+    background-color: #add8e6; 
+    border: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 50%; 
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #87ceeb; 
+    transform: scale(1.1); 
+}
+
+th {
+    background-color: #ffe4e1; 
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    color: #ff1493; 
+}
+
+td {
+    border: 1px solid #ddd;
+    padding: 15px;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    position: relative;
+}
+
+td:hover {
+    background-color: #fffacd; 
+}
+
+.today {
+    background-color: #ffd700 !important; 
+    border-radius: 50%; 
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 1px 1px 2px #cd853f;
+}
+
+/* תאים עם אירועים - הוסף class="event" ב-JS אם יש אירוע */
+/* .event::after {
+    content: '🎉'; 
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    font-size: 12px;
+} */
+
+
+td.empty {
+    background-color: #f5f5f5;
+    cursor: default;
+}
